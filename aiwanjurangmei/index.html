@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱玩具_爱玩具品牌与玩具推荐_爱玩具礼品与玩具资讯</title>
+<meta name="description" content="爱玩具是专注玩具与亲子乐趣的品牌站点，提供爱玩具新品、爱玩具推荐、安全材质、适龄选购与礼盒指南，陪伴每个家庭发现玩具的快乐。">
+<meta name="keywords" content="爱玩具,玩具推荐,玩具品牌,益智玩具,玩具礼品">
+<meta name="theme-color" content="#2C6B5B">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "爱玩具",
+  "alternateName": "爱玩具品牌",
+  "url": "https://www.aitoys.example/",
+  "logo": "https://www.aitoys.example/logo.png",
+  "description": "爱玩具专注为家庭挑选安全、耐玩、有创造力的玩具，提供品牌资讯、适龄推荐与礼盒指南。",
+  "foundingDate": "2018-06-01",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江",
+    "addressLocality": "杭州"
+  },
+  "sameAs": [
+    "https://www.aitoys.example/weibo",
+    "https://www.aitoys.example/douyin"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱玩具",
+  "url": "https://www.aitoys.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.aitoys.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2C6B5B;
+  --brand-deep:#1C4A3E;
+  --brand-light:#E3F0EA;
+  --accent:#E8833A;
+  --accent-soft:#FCE6D4;
+  --ink:#15211D;
+  --muted:#56655F;
+  --line:#D6E2DC;
+  --bg:#F7FAF8;
+  --card:#FFFFFF;
+  --shadow:0 6px 22px rgba(23,58,48,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap;}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.4rem;
+}
+.logo::before{
+  content:"";
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+  flex:none;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-deep);}
+.main-nav{width:100%;}
+.main-nav ul{display:flex;flex-direction:column;gap:.2rem;}
+.main-nav a{
+  display:block;padding:.55rem .7rem;border-radius:10px;font-weight:600;color:var(--ink);
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.main-nav.collapsed{display:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--brand-deep),var(--brand) 58%,#3F8A72);
+  color:#fff;
+  padding:clamp(2.4rem,7vw,5rem) 0 clamp(2.6rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;
+  background:radial-gradient(circle at 30% 30%,rgba(232,131,58,.55),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,5.4vw,3rem);letter-spacing:.02em;margin-bottom:.5em;}
+.hero h1 span{color:#FFD9B8;}
+.hero p{color:#DCEDE6;font-size:clamp(1rem,2.2vw,1.12rem);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease, background .18s ease, color .18s ease;
+}
+.btn-primary{background:var(--accent);color:#20140A;}
+.btn-primary:hover{background:#F79B54;transform:translateY(-2px);color:#20140A;}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 18px 42px rgba(0,0,0,.28);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* Sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.6rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:800;background:var(--accent-soft);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.45rem,3.6vw,2.1rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.1rem,2.2vw,1.28rem);color:var(--brand-deep);}
+.lead{color:var(--muted);font-size:1.02rem;}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease, box-shadow .22s ease;
+  border:1px solid var(--line);
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(23,58,48,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-light);padding:.16rem .6rem;border-radius:999px;
+}
+.card-body p{color:var(--muted);font-size:.94rem;margin:0;}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;font-size:.86rem;color:var(--muted);flex-wrap:wrap;}
+
+/* Filter toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem;}
+.input{
+  flex:1 1 240px;min-width:0;padding:.68rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(44,107,91,.18);}
+.chip{
+  padding:.46rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;font-weight:600;cursor:pointer;color:var(--muted);
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-count{font-size:.88rem;color:var(--muted);margin-left:auto;}
+.empty-note{grid-column:1/-1;text-align:center;padding:2rem;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* Feature band */
+.band{background:linear-gradient(180deg,#fff, var(--brand-light));}
+.feature-list{display:grid;gap:1.1rem;}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.25rem 1.3rem;
+  border-left:5px solid var(--accent);box-shadow:var(--shadow);
+}
+.feature h3{margin-bottom:.35rem;}
+.feature p{color:var(--muted);font-size:.95rem;margin:0;}
+
+/* News */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border-radius:var(--radius);padding:1.15rem 1.25rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.news-meta{font-size:.84rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap;}
+.like-btn{
+  background:var(--accent-soft);color:#8A3D0A;border:1px solid #F0C9A4;
+  border-radius:999px;padding:.32rem .8rem;font-size:.86rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;
+}
+.like-btn:hover{background:#F9D6B6;}
+.like-btn.liked{background:var(--accent);color:#2A1204;border-color:var(--accent);}
+.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.32rem .75rem;font-size:.86rem;font-weight:700;cursor:pointer;color:var(--muted);
+  transition:all .18s ease;
+}
+.fav-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.link-copy{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.32rem .75rem;font-size:.86rem;font-weight:700;cursor:pointer;color:var(--muted);
+}
+.link-copy:hover{border-color:var(--brand);color:var(--brand-deep);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none;}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* Stats */
+.stats{display:grid;gap:1rem;}
+.stat{background:#fff;border-radius:var(--radius);padding:1.3rem;text-align:center;border:1px solid var(--line);box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:clamp(1.6rem,4vw,2.2rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.9rem;color:var(--muted);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,2.8rem);
+  text-align:center;box-shadow:0 16px 38px rgba(28,74,62,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:#D9EDE5;max-width:60ch;margin-inline:auto;}
+.cta .btn-primary{margin-top:1rem;}
+
+/* Footer */
+footer{background:#12201B;color:#B9CCC4;padding:2.6rem 0 2rem;margin-top:1rem;}
+.footer-grid{display:grid;gap:1.6rem;}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer a{color:#B9CCC4;}
+footer a:hover{color:#FFD9B8;}
+.footer-bottom{border-top:1px solid #23352E;margin-top:1.6rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* Toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#15211D;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;
+  box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,30,25,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:210;
+}
+.modal-backdrop.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.6rem;
+  box-shadow:0 22px 50px rgba(0,0,0,.35);
+}
+.modal h3{margin-bottom:.4rem;}
+.modal p{color:var(--muted);font-size:.94rem;}
+.modal .btn{margin-top:.6rem;}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(28,74,62,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);color:#2A1204;}
+
+@media (min-width:700px){
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .news-list{grid-template-columns:repeat(2,1fr);}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none;}
+  .main-nav{width:auto;margin-left:auto;}
+  .main-nav.collapsed{display:block;}
+  .main-nav ul{flex-direction:row;gap:.3rem;}
+}
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:3rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .stats{grid-template-columns:repeat(4,1fr);}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .news-list{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1.2fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="爱玩具首页">爱玩具</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav collapsed" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于爱玩具</a></li>
+        <li><a href="#products">玩具推荐</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">爱玩具，让每个童年都玩出<span>创造力</span></h1>
+        <p>爱玩具是一个专注亲子玩具与益智玩法的品牌。我们相信，一件选得对的玩具，就是孩子认识世界的第一把钥匙。从材质安全到适龄设计，从礼盒包装到亲子共玩，爱玩具把每一次挑选都当成一次郑重的托付。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">看看玩具推荐</a>
+          <a class="btn btn-ghost" href="#about">了解爱玩具故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1000&q=80" alt="爱玩具品牌展示的木质积木玩具，孩子正在桌面上搭建城堡" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于爱玩具</span>
+        <h2 id="about-title">从一间小仓库开始的玩具理想</h2>
+        <p class="lead">2018 年，几位既是父母也是玩具爱好者的伙伴共同创立了爱玩具。我们不追逐短暂的爆款，而是把精力放在两件事上：让孩子真正愿意反复玩，让家长放心地陪着玩。爱玩具的每一款产品，都要经过材质、结构、适龄与玩法四个维度的反复验证。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=800&q=80" alt="爱玩具质检工作台上摆放的木质玩具零件与安全检测记录表" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">安全承诺</span>
+            <h3>材质先行，玩具也要讲良心</h3>
+            <p>爱玩具优先选择水性漆、天然原木与可回收材料，所有接触类玩具均按儿童玩具安全标准送检。我们坚持在包装上清楚标注适用年龄、材质成分与小零件警示，让家长一眼就能判断是否适合自家孩子。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=80" alt="家长与孩子在客厅地毯上一起玩耍爱玩具益智桌游" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">亲子共玩</span>
+            <h3>玩法比玩具本身更重要</h3>
+            <p>爱玩具随包装附赠玩法卡片，不依赖屏幕也能玩出专注力与想象力。我们鼓励家长放下手机加入游戏，用十五分钟的高质量陪伴，换来孩子一整个下午的主动探索。玩具是媒介，关系才是目的。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="stats-title">
+    <div class="wrap">
+      <h2 id="stats-title" class="sr-only">爱玩具品牌数据</h2>
+      <div class="stats">
+        <div class="stat"><strong>8年</strong><span>深耕玩具研发与选品</span></div>
+        <div class="stat"><strong>120+</strong><span>在售玩具与礼盒款式</span></div>
+        <div class="stat"><strong>36万</strong><span>家庭选择爱玩具</span></div>
+        <div class="stat"><strong>96%</strong><span>复购用户满意度反馈</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="band" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩具推荐</span>
+        <h2 id="products-title">按年龄与兴趣，找到那件对的玩具</h2>
+        <p class="lead">爱玩具把推荐拆成清晰的筛选维度：年龄段、玩法类型与预算。你可以直接输入关键词，或者点击标签快速浏览。每一款推荐都标注了适龄范围与核心玩法，方便家长快速判断。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="sr-only" for="searchInput">搜索爱玩具推荐</label>
+        <input class="input" id="searchInput" type="search" placeholder="搜索玩具名称、玩法或适龄关键词">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="积木" type="button">积木搭建</button>
+        <button class="chip" data-filter="益智" type="button">益智逻辑</button>
+        <button class="chip" data-filter="户外" type="button">户外运动</button>
+        <button class="chip" data-filter="礼盒" type="button">礼盒</button>
+        <span class="filter-count" id="filterCount" aria-live="polite"></span>
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="card" data-tags="积木 原创 木质">
+          <img src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?auto=format&fit=crop&w=800&q=80" alt="爱玩具木质大颗粒积木套装，堆叠成小房子的成品展示" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">积木搭建 · 3岁+</span>
+            <h3>原木大颗粒积木</h3>
+            <p>圆角打磨、无毛刺，颗粒尺寸适合小手抓握。支持平面拼图到立体建筑的自由过渡，是爱玩具最经久不衰的入门款。</p>
+            <div class="card-meta"><span>适龄 3-6 岁</span><span>·</span><span>培养空间感</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="益智 逻辑 桌游">
+          <img src="https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&w=800&q=80" alt="爱玩具益智逻辑桌游，木制骰子与图形卡片摆放在桌上" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">益智逻辑 · 5岁+</span>
+            <h3>图形推理桌游</h3>
+            <p>通过卡片配对与规则推理训练观察力，单局约十分钟，适合睡前亲子对局，也能多人参与制造小竞赛。</p>
+            <div class="card-meta"><span>适龄 5-9 岁</span><span>·</span><span>2-4 人</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="户外 运动 平衡">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=80" alt="爱玩具户外平衡车款玩具，孩子在草地上骑行探索" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">户外运动 · 4岁+</span>
+            <h3>轻量化平衡车</h3>
+            <p>车架轻、轮胎宽、转向限位可调，帮助孩子建立身体平衡感。爱玩具建议在家长陪同下于平整场地练习。</p>
+            <div class="card-meta"><span>适龄 4-7 岁</span><span>·</span><span>锻炼协调</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="礼盒 生日 节日">
+          <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=800&q=80" alt="爱玩具节日礼盒包装，盒内整齐摆放多款小玩具" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">礼盒 · 全年龄</span>
+            <h3>节日探索礼盒</h3>
+            <p>一盒包含搭建、拼图与观察三类小玩具，附赠玩法任务卡。开盒即有惊喜，适合生日、周末与节日赠礼。</p>
+            <div class="card-meta"><span>适龄 3-8 岁</span><span>·</span><span>含玩法卡</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="益智 拼图 专注">
+          <img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=800&q=80" alt="爱玩具拼图玩具，孩子低头专注拼接图案" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">专注力 · 4岁+</span>
+            <h3>主题进阶拼图</h3>
+            <p>按片数分阶，从 24 片到 120 片逐步升级。图案取自自然与城市主题，完成一幅后孩子愿意挂在墙上。</p>
+            <div class="card-meta"><span>适龄 4-10 岁</span><span>·</span><span>阶梯难度</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="积木 磁力 创意">
+          <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80" alt="爱玩具磁力片玩具搭建出的彩色立体几何造型" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">积木搭建 · 3岁+</span>
+            <h3>磁力片创意套装</h3>
+            <p>磁吸连接顺滑不易散架，透明度高便于观察结构。爱玩具提供基础片与配件补充装，能随年龄持续扩展玩法。</p>
+            <div class="card-meta"><span>适龄 3-8 岁</span><span>·</span><span>可扩展</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2 id="news-title">爱玩具近期资讯与现场记录</h2>
+        <p class="lead">从新品发布到线下共玩活动，爱玩具用文字记录与家庭相处的每个瞬间。以下内容持续更新，欢迎为喜欢的内容点赞、收藏或复制链接分享给朋友。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-meta"><span>2026-11-18</span><span>·</span><span>新品发布</span></div>
+          <h3>爱玩具发布冬季木质积木新配色</h3>
+          <p>本季爱玩具围绕“暖冬小屋”主题推出六款低饱和配色积木，依旧使用水性漆与天然原木，颗粒边缘进一步优化手感。新配色已在线上与线下门店同步上架，首批随盒附赠冬季搭建图册。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-likes="128" aria-label="点赞这条资讯">♡ <span>128</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="link-copy" type="button" data-link="https://www.aitoys.example/news/winter-blocks">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>2026-10-26</span><span>·</span><span>线下活动</span></div>
+          <h3>“周末共玩日”落地十二座城市</h3>
+          <p>爱玩具“周末共玩日”活动在十二座城市完成本季收官，累计超过四千组家庭到场。现场设置积木搭建区、逻辑桌游区与安全材质讲解区，家长可以亲手触摸材质样本，并就适龄选购向品牌顾问咨询。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-likes="96" aria-label="点赞这条资讯">♡ <span>96</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="link-copy" type="button" data-link="https://www.aitoys.example/news/weekend-playday">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>2026-09-09</span><span>·</span><span>品牌解读</span></div>
+          <h3>为什么爱玩具坚持不做声光爆款</h3>
+          <p>声光玩具能带来短暂的兴奋，但容易让孩子被动接受刺激。爱玩具更愿意把设计预算放在结构与比例上，让孩子自己动手、失败、再尝试。我们相信“可反复玩”才是玩具最珍贵的属性，也是品牌长期的口碑来源。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-likes="154" aria-label="点赞这条资讯">♡ <span>154</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="link-copy" type="button" data-link="https://www.aitoys.example/news/no-flashy-toys">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="band" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">选购指南</span>
+        <h2 id="guide-title">爱玩具给家长的四条实用建议</h2>
+        <p class="lead">玩具不是越多越好，选得对才能玩得久。以下建议来自爱玩具客服与研发团队的日常观察，覆盖年龄、安全、数量与陪伴四个关键点。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <h3>一、先看年龄，再看玩法</h3>
+          <p>玩具包装上的适龄标注不是限制，而是基于小零件风险与手部精细动作能力给出的安全区间。爱玩具建议家长把适龄范围作为第一道筛选条件，再结合孩子当下的兴趣选择玩法类型，避免“买回来太简单就闲置”的情况。</p>
+        </div>
+        <div class="feature">
+          <h3>二、材质与结构比包装更值得看</h3>
+          <p>挑选时可以用手摸边缘是否有毛刺、用力拉拽连接件是否牢固、闻一闻是否有刺鼻气味。爱玩具在售玩具均标注材质与检测信息，家长也可以直接向客服索取详情，把安全感建立在看得见的证据上。</p>
+        </div>
+        <div class="feature">
+          <h3>三、控制数量，留出轮换空间</h3>
+          <p>一次拿出太多玩具容易让孩子注意力分散。爱玩具建议家里常用玩具控制在六到八件一组，每两周轮换一次，把暂时收起的玩具重新拿出来时，孩子往往会像见到新朋友一样重新投入。</p>
+        </div>
+        <div class="feature">
+          <h3>四、陪玩十分钟，胜过买十件</h3>
+          <p>孩子的兴趣很大程度上来自成人的示范。爱玩具鼓励家长每周安排固定的共玩时间，哪怕只有十分钟，也能显著提升孩子对玩具的持续投入度。玩法卡上的提示可以作为开场，之后就把主导权交给孩子。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于爱玩具，家长最常问的几件事</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱玩具的玩具适合几岁的孩子？</button>
+          <div class="faq-a">爱玩具在售产品覆盖 3 岁至 12 岁，每一款都会在包装与商品页清楚标注适龄范围。选购时可先按年龄筛选，再结合孩子的兴趣细分，例如积木搭建、逻辑推理或户外运动。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱玩具使用什么材质，是否安全？</button>
+          <div class="faq-a">爱玩具优先采用天然原木、水性漆与可回收材料，接触类玩具按儿童玩具安全标准送检。包装上会明确标注材质与警示信息，家长也可向客服索取对应批次的检测说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">礼盒类玩具可以定制卡片吗？</button>
+          <div class="faq-a">爱玩具节日探索礼盒支持附加手写祝福卡与礼袋，下单时在备注中填写内容即可。定制卡片不额外增加太多等待时间，适合生日与节日赠礼场景。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">玩具损坏或缺少零件怎么办？</button>
+          <div class="faq-a">爱玩具提供缺件补寄与常见零件单独购买服务。收到产品后如发现缺件或运输破损，可联系客服并提供订单信息，我们会优先安排补发，避免孩子等待太久。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何获得爱玩具的玩法灵感？</button>
+          <div class="faq-a">爱玩具随盒附赠玩法卡片，品牌账号也会定期发布共玩记录与搭建挑战。家长可以关注爱玩具后续内容，把家里的积木、拼图与桌游轮换着玩出新花样。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把一份安心，交到孩子手里</h2>
+        <p>爱玩具会继续把安全、耐玩与陪伴写进每一件产品里。欢迎收藏本页，随时回来看看新的玩具推荐与品牌动态，也可以把链接分享给正在为孩子挑选礼物的朋友。</p>
+        <button class="btn btn-primary" id="shareBtn" type="button">分享爱玩具</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>爱玩具</h4>
+        <p style="font-size:.92rem;">专注亲子玩具与益智玩法，用安全材质与耐玩设计，陪伴每个家庭发现玩具的乐趣。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于爱玩具</a></li>
+          <li><a href="#products">玩具推荐</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#guide">选购指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>玩具品类</h4>
+        <ul>
+          <li><a href="#products">积木搭建</a></li>
+          <li><a href="#products">益智逻辑</a></li>
+          <li><a href="#products">户外运动</a></li>
+          <li><a href="#products">节日礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p style="font-size:.92rem;">服务时间：周一至周日 9:00–20:00<br>地址：浙江省杭州市西湖区文创园 3 号楼<br>邮箱：hello@aitoys.example</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱玩具 版权所有</span>
+      <span>爱玩具 · 玩具推荐 · 亲子共玩</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享爱玩具</h3>
+    <p>已为你准备好页面链接，复制后即可发送给朋友，一起为家里挑一件耐玩的好玩具。</p>
+    <p style="word-break:break-all;background:var(--bg);padding:.6rem .8rem;border-radius:10px;font-size:.86rem;" id="shareUrl">https://www.aitoys.example/</p>
+    <button class="btn btn-primary" id="modalCopy" type="button">复制链接</button>
+    <button class="btn" id="modalClose" type="button" style="background:#EEF3F0;color:var(--brand-deep);">关闭</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('collapsed');
+    navToggle.setAttribute('aria-expanded', String(!open));
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      mainNav.classList.add('collapsed');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Filter + search
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterCount = document.getElementById('filterCount');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var matchQuery = q === '' || text.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = document.getElementById('emptyNote');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.id = 'emptyNote';
+        empty.className = 'empty-note';
+        empty.textContent = '没有找到匹配的爱玩具推荐，换个关键词或点击“全部”试试。';
+        document.getElementById('productGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    filterCount.textContent = '共 ' + visible + ' 款推荐';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        btn.setAttribute('aria-label', '已点赞，点击取消');
+        showToast('已为这条爱玩具资讯点赞');
+      } else {
+        span.textContent = base;
+        btn.setAttribute('aria-label', '点赞这条资讯');
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  // Favorites
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已收藏这条资讯');
+    });
+  });
+
+  // Copy link
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(okMsg); } catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  document.querySelectorAll('.link-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-link'), '链接已复制，可以分享给朋友了');
+    });
+  });
+
+  // Share modal
+  var shareModal = document.getElementById('shareModal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    shareModal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ shareModal.classList.remove('open'); });
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyText('https://www.aitoys.example/', '页面链接已复制');
+  });
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal) shareModal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') shareModal.classList.remove('open');
+  });
+
+  // FAQ accordions
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(isOpen));
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
